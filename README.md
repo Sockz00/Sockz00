@@ -30,7 +30,7 @@ most of my repos are private. i want to put more of my work on here as i finish 
   <a href="https://benwroth.com"><img src="assets/globe.svg" width="30" alt="Website" /></a><br />
   <a href="https://benwroth.com">benwroth.com</a>
   <br /><br />
-  <img src="assets/signal.gif" width="100%" alt="Animated oscilloscope signal" />
+  <img src="assets/character.svg" width="65%" alt="Handwritten ASCII character" />
   <br />
   <sub>it works on my machine :3</sub>
 </div>
